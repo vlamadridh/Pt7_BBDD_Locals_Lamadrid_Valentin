@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <EditText android:id="@+id/etNom" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Nom" />
+    <EditText android:id="@+id/etCognoms" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Cognoms" />
+    <EditText android:id="@+id/etTelf" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Telèfon" android:inputType="phone" />
+    <EditText android:id="@+id/etMarca" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Marca" />
+    <EditText android:id="@+id/etModel" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Model" />
+    <EditText android:id="@+id/etMatricula" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Matrícula" />
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+        <Button android:id="@+id/btnAlta" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="ALTA" />
+        <Button android:id="@+id/btnConsultar" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="BUSCAR" />
+    </LinearLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/viewLlista"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="10dp" />
+
+</LinearLayout>
